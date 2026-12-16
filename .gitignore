@@ -1,0 +1,76 @@
+
+# ==========================================
+# Compiled C++ executables
+# ==========================================
+*
+!*/
+!*.cpp
+!*.cc
+!*.cxx
+!*.c
+!*.h
+!*.hpp
+!*.md
+!*.txt
+!*.json
+!*.yaml
+!*.yml
+!*.csv
+!*.pdf
+!*.png
+!*.jpg
+!.gitignore
+!.gitkeep
+!LICENSE
+!Makefile
+
+# ==========================================
+# Build artifacts
+# ==========================================
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.dSYM/
+*.pdb
+
+build/
+bin/
+dist/
+debug/
+release/
+
+# ==========================================
+# VS Code configuration
+# ==========================================
+.vscode/
+
+# ==========================================
+# macOS system files
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+
+# ==========================================
+# Temporary and log files
+# ==========================================
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
+
+# ==========================================
+# Environment and sensitive files
+# ==========================================
+.env
+.env.*
