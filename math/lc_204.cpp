@@ -4,18 +4,38 @@
 using namespace std;
 class Solution {
 public:
-    int prime(int n) {
-        if (n <= 1) return 0;
-        for (int i = 2; i*i <= n; i++){
-            if (n % i == 0) return 0;
+    int countPrimes(int n) {
+        int count = 0;
+        if (n <= 2) {
+            return 0;
         }
-        return 1;
+
+        vector<bool> isPrime(n, true);
+        isPrime[0] = false;
+        isPrime[1] = false;
+
+        for (int p = 2; p < n; p++) {
+            if (isPrime[p] == true) {
+                for (int i = p * 2; i < n; i += p) {
+                    isPrime[i] = false;
+                }
+            }
+        }
+
+        // Stage 3: Counting
+        // Write your logic here
+        for (int i = 0; i < isPrime.size(); i++ ){
+            if (isPrime[i] == true){
+                count ++;
+            }
+        }
+        return count;
     }
 };
 
 int main() {
     Solution obj;
-    cout << obj.prime(5831);
+    cout << obj.countPrimes(5831);
 
     return 0;
 }
