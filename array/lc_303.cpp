@@ -20,7 +20,7 @@ public:
     int sumRange(int left, int right) {
 
         // Handle left = 0
-        if(left == 0) return prefix[right]++;
+        if(left == 0) return prefix[right];
         
         // Calculate range sum
         return prefix[right] - prefix[left - 1];
